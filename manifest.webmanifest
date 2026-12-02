@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "সুরক্ষিত শৈশব",
+ "short_name": "সুরক্ষিত শৈশব",
+ "lang": "bn",
+ "dir": "ltr",
+ "description": "শিশুদের শরীরের সুরক্ষা ও আত্মরক্ষা শেখার বাংলা অ্যাপ — কার্টুন, খেলা, কুইজ ও অভিভাবক গাইড",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#fffaf0",
+ "theme_color": "#2fb36b",
+ "categories": [
+  "education",
+  "kids"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
